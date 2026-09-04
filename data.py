@@ -9,3 +9,4 @@ INCORRECT_EMAIL = [
 name_order = 'Тестовое наименование'
 product_description = 'Тестовое описание товара'
 cost = '12000'
+url = 'https://qa-desk.education-services.ru/'
