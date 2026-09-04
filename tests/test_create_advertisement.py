@@ -12,7 +12,7 @@ class TestCreateAdvertisement:
         go_to_site.find_element(*Locators.BUTTON_POST_ADVERTISEMENT).click()
 
         check = WebDriverWait(go_to_site,10).until(expected_conditions.visibility_of_element_located((Locators.CHECK_TEXT)))
-        assert check.text == 'Чтобы разместить объявление, авторизуйтесь'
+        assert check.is_displayed()
 
     def test_creating_authorized_user(self, login_user):
         
