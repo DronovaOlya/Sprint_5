@@ -18,7 +18,7 @@ class Locators:
     BUTTON_LOGIN = (By.XPATH, ".//button[@class='buttonPrimary inButtonText undefined inButtonText' and text()='Войти']")
     BUTTON_LOGOUT = (By.XPATH, ".//button[@class='spanGlobal btnSmall' and text()='Выйти']")
     BUTTON_POST_ADVERTISEMENT = (By.XPATH, ".//button[@type='button' and text()='Разместить объявление']")
-    CHECK_TEXT = (By.XPATH, ".//h1[@class='h1']")
+    CHECK_TEXT = (By.XPATH, ".//h1[@class='h1' and text()='Чтобы разместить объявление, авторизуйтесь']")
     INPUT_NAME = (By.CSS_SELECTOR, "input[name='name']")
     TEXTAREA_DESCRIPTION = (By.CSS_SELECTOR, "textarea[name='description']")
     INPUT_PRICE = (By.CSS_SELECTOR, "input[name='price']")
